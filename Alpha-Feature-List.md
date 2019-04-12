@@ -1,9 +1,9 @@
 ### User Definitions
 
-* Buyer - an unauthenticated user on the receiving end of a request
-* Agent - an authenticated user with permissions to send a request
-* Office Manager - an authenticated user with permissions to see all requests with a specific destination account
-* Admin - a super-user who has backend access (does not need a full UI to take actions)
+* **Buyer** - an unauthenticated user on the receiving end of a request
+* **Agent** - an authenticated user with permissions to send a request
+* **Office Manager** - an authenticated user with permissions to see all requests with a specific destination account
+* **Admin** - a super-user who has backend access (does not need a full UI to take actions)
 
 ### Feature List
 
